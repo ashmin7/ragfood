@@ -1,0 +1,7 @@
+# Personal Reflection (RAG Week 2 — 200+ words)
+
+Building the enhanced RAG-Food system helped me understand how **embeddings** turn text into vectors so that semantically similar ideas cluster together. I saw that the **quality of data** has a direct impact on retrieval: longer, well-structured descriptions produced more stable answers than short bullet points. Adding fields like ingredients, preparation, and cultural notes improved recall because the model had multiple angles to match a user query.
+
+I also learned the importance of **chunking** and **consistent schema**. Even small schema mismatches can reduce retrieval quality or break the loader. Keeping a consistent JSON structure and descriptive, domain-specific vocabulary made a big difference. On the model side, `mxbai-embed-large` provided strong retrieval for food-related queries, while `llama3.2` produced fluent, context-aware answers when the RAG context was relevant.
+
+From a workflow perspective, forking and working on a feature branch mirrored a real project. Clear commit messages and a readable README turned this into a portfolio artifact I can share. For testing, I used broad queries (nutrition, dietary constraints) and specific dish questions to validate precision and coverage. The main takeaway is that **great RAG systems are as much about data curation and evaluation as they are about models**. Going forward, I want to measure retrieval quality with simple metrics (hit rate, latency) and iterate on prompts and data structure to keep improving results.

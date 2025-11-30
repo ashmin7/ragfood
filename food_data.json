@@ -1,0 +1,343 @@
+[
+  {
+    "name": "Dal Bhat",
+    "category": "Staple meal",
+    "origin": "Nepal",
+    "description": "Dal bhat is Nepal’s everyday staple: steamed rice served with a lentil soup and seasonal sides. A typical plate includes tarkari (curried vegetables), leafy saag, and a bright tomato achar. The combination provides sustained energy, complete plant protein when lentils are paired with rice, and comforting warmth. It’s designed for hard daily work at altitude and is deeply tied to hospitality and family mealtimes.",
+    "ingredients": [
+      "rice",
+      "yellow or black lentils",
+      "onion",
+      "garlic",
+      "ginger",
+      "turmeric",
+      "cumin",
+      "mustard oil",
+      "seasonal vegetables",
+      "salt"
+    ],
+    "preparation": "Simmer lentils with aromatics until creamy; temper with hot oil, cumin, garlic, and turmeric. Steam rice separately. Cook seasonal vegetables with mild spices. Serve rice topped with dal, sides of tarkari and greens, and achar.",
+    "nutrition": "Good source of plant protein, complex carbohydrates, iron, folate, and fiber; low in saturated fat. When paired, rice and lentils form a complete amino acid profile.",
+    "cultural": "Eaten twice daily in many Nepali homes. Offering refills to guests is a sign of warmth and respect.",
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  {
+    "name": "Momo (Vegetable)",
+    "category": "Dumpling",
+    "origin": "Nepal/Tibet",
+    "description": "Vegetable momo are hand-pleated dumplings filled with finely chopped cabbage, carrot, spring onion, and aromatics. They’re typically steamed and served with a zingy tomato-sesame chutney. Light yet satisfying, momo represent mountain trade routes and cultural blending. The dish is social—families gather to fold trays of dumplings together, especially during festivals and cool evenings.",
+    "ingredients": [
+      "plain flour",
+      "water",
+      "cabbage",
+      "carrot",
+      "spring onion",
+      "garlic",
+      "ginger",
+      "soy sauce",
+      "sesame oil",
+      "tomato",
+      "sesame",
+      "chili"
+    ],
+    "preparation": "Knead a soft dough; rest. Combine finely chopped vegetables with aromatics and seasoning. Roll small wrappers, fill, and pleat. Steam until translucent and serve with tomato-sesame achar.",
+    "nutrition": "Low in fat when steamed; provides vitamins A and C from vegetables and energy from carbohydrates. Can be higher in sodium depending on dipping sauce.",
+    "cultural": "Popular street food in Kathmandu and diaspora communities; folding styles signal family traditions.",
+    "dietary": [
+      "vegetarian"
+    ]
+  },
+  {
+    "name": "Gundruk Ko Jhol",
+    "category": "Soup/fermented greens",
+    "origin": "Nepal",
+    "description": "Gundruk ko jhol is a tangy soup made from fermented leafy greens such as mustard leaves. The fermentation preserves harvest surplus and adds probiotics, giving a distinctive sour depth. Simmered with tomatoes, garlic, and chili, it pairs beautifully with rice. The dish reflects resourcefulness in Himalayan villages, where long winters demand nutrient-dense preserved foods.",
+    "ingredients": [
+      "gundruk (fermented greens)",
+      "tomato",
+      "garlic",
+      "green chili",
+      "turmeric",
+      "mustard oil",
+      "salt",
+      "water"
+    ],
+    "preparation": "Rinse gundruk lightly, then simmer with tomatoes and aromatics. Finish with a hot mustard-oil tempering and serve hot alongside rice or millet.",
+    "nutrition": "Fermentation may support gut health; provides fiber, minerals, and plant compounds; low in calories and saturated fat.",
+    "cultural": "A heritage food of hill communities; households often sun-dry and ferment greens after harvest.",
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ]
+  },
+  {
+    "name": "Sel Roti",
+    "category": "Festive bread",
+    "origin": "Nepal",
+    "description": "Sel roti is a ring-shaped, crisp-edged rice bread fried during festivals like Dashain and Tihar. Made from soaked rice ground into a batter with cardamom and milk or water, it’s fragrant, slightly sweet, and wonderfully chewy. Families prepare large batches to share with neighbors and travelers, turning doorways and courtyards into joyful, aromatic fry stations.",
+    "ingredients": [
+      "rice",
+      "sugar",
+      "cardamom",
+      "milk or water",
+      "ghee or oil",
+      "banana (optional)"
+    ],
+    "preparation": "Soak and grind rice into a smooth batter; season lightly. Pour rings of batter into hot ghee or oil until golden and puffed. Drain and cool.",
+    "nutrition": "Energy-dense; provides carbohydrates for quick fuel. Best enjoyed occasionally due to frying and sugar content.",
+    "cultural": "Symbol of welcome and festivity; gifting sel roti is a sign of respect and kinship.",
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  {
+    "name": "Aloo Tama",
+    "category": "Curry/stew",
+    "origin": "Nepal (Newa cuisine)",
+    "description": "Aloo tama is a lively stew combining potatoes with sour bamboo shoots, sometimes with black-eyed peas for extra body. The hallmark is its pleasant tang from fermented bamboo, balanced by turmeric, cumin, and chili. It’s hearty, affordable, and perfect with rice on a rainy day. The dish showcases Newa culinary ingenuity in preserving seasonal produce for year‑round flavor.",
+    "ingredients": [
+      "potato",
+      "sour bamboo shoots",
+      "black-eyed peas",
+      "onion",
+      "garlic",
+      "ginger",
+      "turmeric",
+      "cumin",
+      "tomato",
+      "mustard oil"
+    ],
+    "preparation": "Boil peas until tender. Sauté aromatics in mustard oil, add potatoes and bamboo, then tomatoes and spices. Simmer to a thick, tangy gravy.",
+    "nutrition": "Provides fiber, potassium, complex carbs, and plant protein (with peas); low in saturated fat.",
+    "cultural": "Common in Kathmandu Valley; families tweak sourness based on their bamboo shoot preserves.",
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ]
+  },
+  {
+    "name": "Grilled Salmon with Lemon",
+    "category": "Lean protein",
+    "origin": "Global",
+    "description": "Grilled salmon is a simple, quick dish that concentrates on clean flavors: fresh fish, lemon, and a touch of salt. Rich in omega‑3 fatty acids, salmon supports heart and brain health. Grilling at medium heat preserves moisture while adding a lightly charred exterior. Pair with steamed greens and whole grains for a balanced, weeknight‑friendly plate.",
+    "ingredients": [
+      "salmon fillet",
+      "lemon",
+      "olive oil",
+      "salt",
+      "pepper"
+    ],
+    "preparation": "Pat fillet dry, brush with oil, season, and grill skin‑side down until just opaque. Finish with lemon juice.",
+    "nutrition": "High in EPA/DHA omega‑3s, quality protein, B vitamins, and selenium; low in carbs.",
+    "cultural": "A modern healthy staple popular in Mediterranean and Pacific Northwest cooking.",
+    "dietary": [
+      "gluten-free"
+    ]
+  },
+  {
+    "name": "Quinoa Chickpea Bowl",
+    "category": "Whole grains",
+    "origin": "Andean-inspired",
+    "description": "This bowl layers fluffy quinoa with roasted chickpeas, cherry tomatoes, cucumber, and a lemon‑tahini dressing. It’s an easy meal prep option delivering complete plant protein, fiber, and slow‑release energy. The contrasting textures—crisp veg, creamy sauce, tender grains—keep it satisfying without heaviness, perfect for lunches that need to travel well.",
+    "ingredients": [
+      "quinoa",
+      "chickpeas",
+      "olive oil",
+      "cucumber",
+      "cherry tomato",
+      "parsley",
+      "tahini",
+      "lemon",
+      "garlic",
+      "salt"
+    ],
+    "preparation": "Cook quinoa; roast chickpeas with oil and salt until crisp. Toss veg and herbs; whisk lemon‑tahini dressing. Assemble bowls.",
+    "nutrition": "High in fiber and plant protein; provides iron, magnesium, and folate; low in saturated fat.",
+    "cultural": "Blends Andean grains with Middle Eastern pantry flavors for an accessible, global bowl.",
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ]
+  },
+  {
+    "name": "Greek Yogurt Parfait",
+    "category": "Breakfast/snack",
+    "origin": "Mediterranean-inspired",
+    "description": "A quick layered parfait of thick Greek yogurt, seasonal fruit, and a sprinkle of nuts or oats. The creamy tang offers a protein boost while fruit adds natural sweetness and micronutrients. It’s endlessly adaptable to local produce and makes a steady morning routine that avoids sugar crashes common with refined pastries.",
+    "ingredients": [
+      "Greek yogurt",
+      "berries or seasonal fruit",
+      "walnuts or almonds",
+      "oats (optional)",
+      "honey (optional)"
+    ],
+    "preparation": "Layer yogurt with sliced fruit and nuts in a glass; drizzle with honey if desired. Serve chilled.",
+    "nutrition": "High in protein and calcium; provides probiotics, fiber (with fruit/oats), and healthy fats from nuts.",
+    "cultural": "Mediterranean breakfast traditions inspire this minimalist, nutrient‑dense start.",
+    "dietary": [
+      "vegetarian",
+      "gluten-free (without oats or with GF oats)"
+    ]
+  },
+  {
+    "name": "Stir‑Fried Tofu and Broccoli",
+    "category": "Plant protein",
+    "origin": "East Asian-inspired",
+    "description": "A fast stir‑fry of firm tofu and bright broccoli with garlic, ginger, and a light soy sauce glaze. The key is high heat for charred edges and crisp‑tender veg. It’s a budget‑friendly, weeknight staple that packs protein, iron, and calcium, proving plant‑based dinners can be both hearty and straightforward.",
+    "ingredients": [
+      "firm tofu",
+      "broccoli",
+      "garlic",
+      "ginger",
+      "soy sauce",
+      "cornstarch",
+      "neutral oil",
+      "spring onion"
+    ],
+    "preparation": "Press tofu, cube, toss with cornstarch, and sear until golden. Add broccoli and aromatics; splash with soy and a little water to glaze.",
+    "nutrition": "High in plant protein, fiber, iron, and calcium (if set with calcium sulfate); low in saturated fat.",
+    "cultural": "Borrowed from Chinese home‑style stir‑fries adapted worldwide for quick healthy meals.",
+    "dietary": [
+      "vegan"
+    ]
+  },
+  {
+    "name": "Lentil and Spinach Soup",
+    "category": "Soup",
+    "origin": "Global",
+    "description": "This one‑pot soup simmers red or brown lentils with onion, garlic, cumin, and a handful of spinach. It’s comforting, economical, and great for batch cooking. A squeeze of lemon wakes the flavors. Served with whole‑grain bread, it provides lasting fullness and checks many boxes for nutrient density on busy days.",
+    "ingredients": [
+      "lentils",
+      "onion",
+      "garlic",
+      "carrot",
+      "cumin",
+      "spinach",
+      "lemon",
+      "olive oil",
+      "salt"
+    ],
+    "preparation": "Sauté aromatics; add lentils and water. Simmer until soft, stir in spinach to wilt, finish with lemon.",
+    "nutrition": "Rich in fiber, plant protein, folate, and iron; low in fat; supports steady energy.",
+    "cultural": "A universal comfort, with variations from Middle Eastern to Mediterranean kitchens.",
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ]
+  },
+  {
+    "name": "Margherita Pizza",
+    "category": "Flatbread/pizza",
+    "origin": "Italy",
+    "description": "Margherita pizza celebrates balance: a thin, blistered crust, bright tomato sauce, fresh mozzarella, and basil. The modest toppings let the dough’s fermentation, olive oil, and dairy sweetness shine. It’s a lesson in restraint and technique, beloved across the world for its simplicity and nostalgic comfort.",
+    "ingredients": [
+      "00 flour",
+      "water",
+      "yeast",
+      "salt",
+      "tomato",
+      "mozzarella",
+      "basil",
+      "olive oil"
+    ],
+    "preparation": "Ferment dough until airy. Stretch by hand, top thinly with sauce and mozzarella. Bake on a stone or steel at high heat; finish with basil and oil.",
+    "nutrition": "Provides carbohydrates, calcium, and some protein; energy‑dense; best in moderate portions.",
+    "cultural": "Symbolic colors of the Italian flag; a benchmark for pizzerias’ craft.",
+    "dietary": [
+      "vegetarian"
+    ]
+  },
+  {
+    "name": "Chicken Tikka",
+    "category": "Grilled skewers",
+    "origin": "Indian subcontinent",
+    "description": "Chicken tikka features yogurt‑marinated chunks perfumed with garam masala, turmeric, garlic, and ginger, grilled until lightly charred. The yogurt tenderizes while locking in juices. It’s festive yet weeknight‑practical, often served with lemon wedges, onion rings, and mint chutney or rolled in flatbread for a portable meal.",
+    "ingredients": [
+      "chicken",
+      "yogurt",
+      "garlic",
+      "ginger",
+      "garam masala",
+      "turmeric",
+      "chili powder",
+      "lemon",
+      "salt"
+    ],
+    "preparation": "Marinate chicken in spiced yogurt for several hours. Skewer and grill over medium‑high heat until cooked through; rest briefly.",
+    "nutrition": "High‑protein; moderate fat depending on cuts used; low in carbs; good source of B vitamins.",
+    "cultural": "A restaurant classic with variations across South Asia and the diaspora.",
+    "dietary": []
+  },
+  {
+    "name": "Sushi (Avocado Cucumber Maki)",
+    "category": "Rice rolls",
+    "origin": "Japan",
+    "description": "Simple maki rolls with lightly seasoned sushi rice, sheets of nori, creamy avocado, and crisp cucumber. Clean flavors highlight vinegared rice and precise knife work. These rolls make a great entry point for sushi at home and can be paired with miso soup and pickles for a balanced meal.",
+    "ingredients": [
+      "sushi rice",
+      "nori",
+      "rice vinegar",
+      "sugar",
+      "salt",
+      "avocado",
+      "cucumber"
+    ],
+    "preparation": "Cook rice and season with vinegar mixture. Spread on nori, add avocado and cucumber, roll tightly, and slice with a wet knife.",
+    "nutrition": "Provides complex carbs, fiber, and healthy fats; low in saturated fat; sodium varies with soy sauce.",
+    "cultural": "Showcases Japanese attention to balance, texture, and seasonality.",
+    "dietary": [
+      "vegan"
+    ]
+  },
+  {
+    "name": "Shakshuka",
+    "category": "Egg dish",
+    "origin": "North Africa/Levant",
+    "description": "Shakshuka gently poaches eggs in a spiced tomato and capsicum base with onions, garlic, and paprika. It’s cooked in a single pan and brought to the table bubbling, ready to scoop with bread. The dish is flexible—add spinach, feta, or chickpeas—and perfect for brunch or light dinner with a salad.",
+    "ingredients": [
+      "eggs",
+      "tomato",
+      "capsicum",
+      "onion",
+      "garlic",
+      "paprika",
+      "cumin",
+      "olive oil",
+      "salt"
+    ],
+    "preparation": "Sauté onions and capsicum, add tomatoes and spices, simmer to a thick sauce. Make wells and crack in eggs; cover until whites set.",
+    "nutrition": "High‑quality protein, lycopene from tomatoes, and healthy fats; moderate calories per serving.",
+    "cultural": "Shared across Maghrebi and Middle Eastern cuisines; beloved in cafés worldwide.",
+    "dietary": [
+      "gluten-free"
+    ]
+  },
+  {
+    "name": "Tacos de Maíz (Bean & Salsa)",
+    "category": "Street food",
+    "origin": "Mexico",
+    "description": "Corn‑tortilla tacos filled with seasoned beans, fresh salsa, onion, coriander, and a squeeze of lime. The foundation is masa’s toasty aroma, which pairs with creamy legumes and bright acidity. They’re quick to assemble, highly portable, and easy to scale for gatherings or weeknight dinners.",
+    "ingredients": [
+      "corn tortillas",
+      "black or pinto beans",
+      "onion",
+      "garlic",
+      "coriander",
+      "tomato",
+      "chili",
+      "lime",
+      "salt"
+    ],
+    "preparation": "Warm tortillas on a hot pan. Season beans with garlic and spices. Spoon into tortillas, top with salsa, onion, coriander, and lime.",
+    "nutrition": "Rich in fiber and plant protein; naturally gluten‑free; low in saturated fat; nutrient density depends on toppings.",
+    "cultural": "Street‑food mainstay reflecting regional salsas and family recipes.",
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ]
+  }
+]

@@ -1,146 +1,88 @@
-Here’s a clear, beginner-friendly `README.md` for your RAG project, designed to explain what it does, how it works, and how someone can run it from scratch.
+# RAG-Food — Enhanced Version (Ashmin Aryal)
 
----
+This fork enhances the original **RAG-Food** system by adding 15 diverse food items, extensive metadata, and a structured testing process. It also documents setup, models, and a professional Git workflow.
 
-## 📄 `README.md`
+## What I Added
+- **15 new food items** (5 Nepali/cultural, 5 healthy focus, 5 international) with:
+  - 50+ word descriptions, ingredients, preparation, nutrition, cultural notes, dietary tags
+- **Query test suite** (`queries.txt`) to validate retrieval quality
+- **Documentation**: Setup steps, model pulls, tips for screenshots, and a personal learning reflection
 
-````markdown
-# 🧠 RAG-Food: Simple Retrieval-Augmented Generation with ChromaDB + Ollama
+## Quick Start
 
-This is a **minimal working RAG (Retrieval-Augmented Generation)** demo using:
+### 1) Prerequisites
+- Python 3.10+
+- [Ollama](https://ollama.com/)
+- Git
+- VS Code Insiders (recommended for agent features)
 
-- ✅ Local LLM via [Ollama](https://ollama.com/)
-- ✅ Local embeddings via `mxbai-embed-large`
-- ✅ [ChromaDB](https://www.trychroma.com/) as the vector database
-- ✅ A simple food dataset in JSON (Indian foods, fruits, etc.)
-
----
-
-## 🎯 What This Does
-
-This app allows you to ask questions like:
-
-- “Which Indian dish uses chickpeas?”
-- “What dessert is made from milk and soaked in syrup?”
-- “What is masala dosa made of?”
-
-It **does not rely on the LLM’s built-in memory**. Instead, it:
-
-1. **Embeds your custom text data** (about food) using `mxbai-embed-large`
-2. Stores those embeddings in **ChromaDB**
-3. For any question, it:
-   - Embeds your question
-   - Finds relevant context via similarity search
-   - Passes that context + question to a local LLM (`llama3.2`)
-4. Returns a natural-language answer grounded in your data.
-
----
-
-## 📦 Requirements
-
-### ✅ Software
-
-- Python 3.8+
-- Ollama installed and running locally
-- ChromaDB installed
-
-### ✅ Ollama Models Needed
-
-Run these in your terminal to install them:
-
+### 2) Clone Your Fork
 ```bash
-ollama pull llama3.2
-ollama pull mxbai-embed-large
-````
-
-> Make sure `ollama` is running in the background. You can test it with:
->
-> ```bash
-> ollama run llama3.2
-> ```
-
----
-
-## 🛠️ Installation & Setup
-
-### 1. Clone or download this repo
-
-```bash
-git clone https://github.com/yourname/rag-food
-cd rag-food
+git clone https://github.com/<your-username>/ragfood.git
+cd ragfood
 ```
 
-### 2. Install Python dependencies
-
+### 3) Models (Ollama)
 ```bash
+ollama pull mxbai-embed-large
+ollama pull llama3.2
+```
+
+### 4) Python Deps
+```bash
+python -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
+pip install --upgrade pip
 pip install chromadb requests
 ```
 
-### 3. Run the RAG app
-
+### 5) Run the App
 ```bash
 python rag_run.py
 ```
 
-If it's the first time, it will:
+> If the repository expects a different entry file, check its README. Keep a terminal screenshot of successful startup and some Q&A.
 
-* Create `foods.json` if missing
-* Generate embeddings for all food items
-* Load them into ChromaDB
-* Run a few example questions
-
----
-
-## 📁 File Structure
-
-```
-rag-food/
-├── rag_run.py       # Main app script
-├── foods.json       # Food knowledge base (created if missing)
-├── README.md        # This file
-```
-
----
-
-## 🧠 How It Works (Step-by-Step)
-
-1. **Data** is loaded from `foods.json`
-2. Each entry is embedded using Ollama's `mxbai-embed-large`
-3. Embeddings are stored in ChromaDB
-4. When you ask a question:
-
-   * The question is embedded
-   * The top 1–2 most relevant chunks are retrieved
-   * The context + question is passed to `llama3.2`
-   * The model answers using that info only
-
----
-
-## 🔍 Try Custom Questions
-
-You can update `rag_run.py` to include your own questions like:
-
-```python
-print(rag_query("What is tandoori chicken?"))
-print(rag_query("Which foods are spicy and vegetarian?"))
+## Data
+Replace or merge your repo’s `food_data.json` with the one in this folder. Ensure the schema matches your code. Fields used here:
+```json
+{
+  "name": "...",
+  "category": "...",
+  "origin": "...",
+  "description": "...",
+  "ingredients": ["..."],
+  "preparation": "...",
+  "nutrition": "...",
+  "cultural": "...",
+  "dietary": ["vegan","gluten-free"]
+}
 ```
 
+## Testing
+Use `queries.txt` for coverage:
+- Specific dishes, nutrition, cultural, dietary restrictions, cooking methods
+- Log answers and correctness (precision/recall feel), latency, and any failure cases
+
+## Screenshots
+Create a `screenshots/` folder with:
+- App start in terminal
+- At least 10 successful query/answer pairs
+- Example of a dietary filter response
+- Example of a cultural cuisine explanation
+
+## GitHub Workflow (Summary)
+- Fork → Clone → Create a branch → Modify → Commit with messages → Push → PR (optional)
+- Keep your repo **public** for review
+
+See **GIT_WORKFLOW.md** for exact commands.
+
+## Sample Queries
+See `queries.txt` in this folder.
+
+## Reflection
+See `reflection.md` (200+ words). Include what you learned about embeddings, vector search, chunking, and data quality.
+
 ---
 
-## 🚀 Next Ideas
-
-* Swap in larger datasets (Wikipedia articles, recipes, PDFs)
-* Add a web UI with Gradio or Flask
-* Cache embeddings to avoid reprocessing on every run
-
----
-
-## 👨‍🍳 Credits
-
-Made by Callum using:
-
-* [Ollama](https://ollama.com)
-* [ChromaDB](https://www.trychroma.com)
-* [mxbai-embed-large](https://ollama.com/library/mxbai-embed-large)
-* Indian food inspiration 🍛
-
+© 2025 Ashmin Aryal
